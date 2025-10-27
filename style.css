@@ -1,85 +1,113 @@
 body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    margin: 0;
-    min-height: 100vh;
     display: flex;
     flex-direction: column;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
 }
 
-.hero, .header, .footer {
-    background-color: #1F2937;
+/* Header, Hero and Footer Section CSS Adjustments */
+
+.header,
+.hero,
+.footer {
+    background-color: #1f2937;
     color: white;
-    display: flex;
-    align-items: center;
 }
 
-.header {
-    padding: 0 16px;
-    font-size: 24px;
-    color: #f9faf8;
+
+/* HEADER */
+
+.header{
     display: flex;
     justify-content: space-between;
-    flex:1;
-}
-
-.header ul {
-    font-size: 18px;
-    color: #e5e7eb;
-    display: flex;
-    gap: 24px;
-    justify-content: flex-end;
     align-items: center;
-
+    margin: 0;
+    padding: 20px 80px;
+    height: 72px;
 }
 
-.hero {
-    display: flex;
-    justify-content: center;
-    gap: 75px;
-    padding: 70px;
-    width: 500px;
-}
-
-.footer {
-    justify-content: center;
-    display: flex;
-    align-items: center;
-    font-size: 12px;
-    color: #f9faf8;
+.logo {
+    font-size: 24px;
+    font-weight: bold;
 }
 
 ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
+    display: flex;
+    list-style-type: none;
+    justify-content: flex-end;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
 }
 
 li {
     margin-bottom: 16px;
 }
 
-.main-body {
-    background-color: white;
+a {
+    text-decoration: none;
+    color: white;
 }
 
-.quote {
-    background-color: #e5e7eb;
-    color: #1F2937;
+/* HERO */
+
+.hero {
+    padding: 20px 80px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 100px;
 }
 
-.thor {
-    font-size: 36px;
-    font-weight: 300;
+.hero-text {
+    width: 450px;
+    margin-right: 50px;
 }
 
-.author {
-    font-size: 18px;
+.hero-title {
+    margin-bottom: 0;
+    padding: 0;
+    font-size: 48px;
+    color: #f9faf8;
     font-weight: 900;
 }
 
-.button {
+.hero-sub {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.tower_bridge {
+    margin: 0;
+}
+
+button {
     background-color: #3882f6;
     color: white;
+    font-size: 18px;
+    font-weight: 900;
     border-radius: 10px;
-    margin: 100px 50px;
+    width: 100px;
+    padding: 5px;
+
+}
+
+/* Information Section */
+
+.main-body {
+
+}
+
+
+
+
+
+.footer {
+    height: 72px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
